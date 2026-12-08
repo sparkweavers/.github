@@ -1,8 +1,7 @@
 name: New Project
 description: Describe why and what we want to do here and how we can measure the success
 title: "[Project]: "
-labels: ["Project"]
-type: Feature
+type: Project
 projects: ["sparkweavers/1"]
 assignees: []
 body:

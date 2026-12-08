@@ -1,7 +1,6 @@
 name: New Board Item
 description: Suggest a to do to fulfill a project's goal
 title: "[Board Item]: "
-labels: ["task"]
 type: Task
 projects: ["sparkweavers/1"]
 assignees: []
