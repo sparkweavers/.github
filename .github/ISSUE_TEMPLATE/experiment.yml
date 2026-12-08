@@ -1,7 +1,6 @@
 name: New Experiment
 description: Create a new experiment to test a hypothesis and measure success.
 title: "[Experiment]: "
-labels: ["task"]
 type: Task
 projects: ["sparkweavers/1"]
 assignees: []
